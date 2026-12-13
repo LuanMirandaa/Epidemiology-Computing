@@ -11,3 +11,4 @@ Implemente o modelo SLITR desenvolvido em Python. Simule a evolução da tubercu
 ## 3. Elaboração do artigo científico
 
 Agora elabore um artigo científico utilizando a modelagem matemática e os resultados da simulação desenvolvidos anteriormente. Inclua introdução, metodologia, equações, resultados, gráficos, discussão, limitações, conclusão e referências confiáveis, mantendo coerência entre os resultados e o código.
+
